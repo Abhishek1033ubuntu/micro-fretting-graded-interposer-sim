@@ -13,6 +13,10 @@
 
 ---
 
+![Micro-Fretting Connector Mitigation and Graded Interposer Optimization Overview](docs/figures/Micro-Fretting%20Connector%20Mitigation%20%26%20Interposer%20optimization%20in%20high%20cycle%20connectors.png)
+
+---
+
 ## 1. The Engineering Problem Statement
 
 Separable electrical interfaces—particularly **RF, test-probe, and read/write plug-and-play interconnects** (e.g., DDR/RAM edge connectors, modular docks, PCIe/SerDes launches)—cannot natively replicate the atomic lattice continuity of a metallurgical weld or solder joint.
