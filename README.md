@@ -133,9 +133,18 @@ The script prints the baseline table, the top 5 dual-gate graded interposer cand
 
 This repository was developed as an **independent, human-in-the-loop computational R&D workflow** by **Abhishek Singh** using **Google Gemini** for systems framing, Python simulation authoring, and documentation review. All modeling assumptions, trade-off decisions, and scope boundaries were directed and verified by the author.
 
-* **Author:** Abhishek Singh
+* **Author:** Abhishek Singh | UIDAI: 9414 9122 9013  
 * **Location:** Madhya Pradesh, India
 * **Emails:** `abhishek1033@gmail.com` | `abhishek.s@live.in` | `abhishek80@outlook.com`
 * **ORCID:** [https://orcid.org/0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)
 * **GitHub:** [https://github.com/Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)
 * **Copyright:** Copyright (c) 2026 Abhishek Singh — Released under the [MIT License](https://www.google.com/search?q=LICENSE).
+
+---
+
+## ⚡ Support
+
+| Platform | Link |
+| :--- | :--- |
+| **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
+| **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
