@@ -13,7 +13,7 @@
 
 ---
 
-![Micro-Fretting Connector Mitigation and Graded Interposer Optimization Overview](docs/figures/Micro-Fretting_Connector_Mitigation_Interposer_optimization_in_high_cycle_connectors.png)
+![Micro-Fretting Connector Mitigation and Graded Interposer Optimization Overview](docs/figures/Micro-Fretting_&_Connector_Mitigation_Interposer_optimization_in_high_cycle_connectors.png)
 
 ---
 
@@ -101,7 +101,7 @@ micro-fretting-graded-interposer-sim/
     ├── SCOPE_AND_LIMITATIONS.md           # Verification boundary & coupon handoff notes
     └── figures/
         └── fretting_pareto_optimization.png
-        └── Micro-Fretting_Connector_Mitigation_Interposer_optimization_in_high_cycle_connectors.png
+        └── Micro-Fretting_&_Connector_Mitigation_Interposer_optimization_in_high_cycle_connectors.png
 
 ```
 
