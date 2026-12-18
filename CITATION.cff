@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or case study in your research, please cite it as below."
+title: "micro-fretting-graded-interposer-sim: Dual-Gate In-Silico Screening POC"
+version: "1.0.0-sim"
+date-released: "2026-12-18"
+license: "MIT"
+repository-code: "https://github.com/Abhishek1033ubuntu/micro-fretting-graded-interposer-sim"
+authors:
+  - given-names: "Abhishek"
+    family-names: "Singh"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    email: "abhishek1033@gmail.com"
+abstract: >-
+  Monte Carlo-screened, dual-gate in-silico proof-of-concept comparing a welded
+  reference against dry non-noble alloy, dry graphene film, clamped elastic-shim
+  interposer, and two-layer graded interposer architectures under thermal and
+  vibration-induced micro-fretting. Includes launch-compensated RF impedance
+  gating and a 500-sample (+/-5%) tolerance check. Developed as an AI-assisted
+  R&D workflow in collaboration with Google Gemini. Hardware Kelvin and VNA
+  coupon validation remains pending.
+keywords:
+  - micro-fretting
+  - contact-resistance
+  - graded-interposer
+  - pareto-optimization
+  - monte-carlo-simulation
+  - rf-interconnects
+  - tribology
+  - in-silico-poc
