@@ -97,4 +97,40 @@ micro-fretting-graded-interposer-sim/
     ├── SCOPE_AND_LIMITATIONS.md           # Verification boundary & coupon handoff notes
     └── figures/
         └── fretting_pareto_optimization.png
+
 ```
+
+---
+
+## 6. Quick Start
+
+```bash
+pip install -r requirements.txt
+python src/sim_micro_fretting_interfaces.py
+
+```
+
+The script prints the baseline table, the top 5 dual-gate graded interposer candidates, the 500-sample Monte Carlo yield summary, and saves `fretting_pareto_optimization.png`.
+
+---
+
+## 7. Global References & Real-World Context
+
+* **Sandia / OSTI — *Reliability Model Development for Photovoltaic Connector Lifetime*:** 4-wire baseline contact resistance (~2.3 mΩ nominal in surveyed harnesses) alongside thermal-humidity and grime exposure. [View Report](https://www.osti.gov/servlets/purl/1083087)
+* **ResearchGate — *Impact of Electrical Contact Resistance on the High-Speed Transmission and On-Line Diagnosis of Electrical Connector Intermittent Faults*:** High-speed digital transmission degradation and intermittent fault diagnostics. [View Publication](https://www.researchgate.net/publication/314715317_Impact_of_Electrical_Contact_Resistance_on_the_High-Speed_Transmission_and_On-Line_Diagnosis_of_Electrical_Connector_Intermittent_Faults)
+* **ResearchGate — *The Impact of Contact Resistance on High-Speed Digital Signal Transmission*:** Signal-integrity effects of contact resistance drift. [View Publication](https://www.researchgate.net/publication/3971837_The_impact_of_contact_resistance_on_high_speed_digital_signal_transmission)
+* **MDPI *Metals* — *Effect of Two Graphene Coatings on the Friction and Wear of Sliding Electrical Contact Interface*:** Friction reduction alongside wear-track depletion and contact-voltage stabilization trade-offs. [View Article](https://www.mdpi.com/2075-4442/10/11/305)
+* **LINK-PP — *RJ45 Field Failure Analysis: OEM Ethernet Hardware Teardown*:** Insertion loss, return loss, and shielding teardown context. [View Analysis](https://www.link-pp.com/resources/troubleshooting/rj45-field-failure-analysis/)
+
+---
+
+## 8. AI Collaboration & Attribution
+
+This repository was developed as an **independent, human-in-the-loop computational R&D workflow** by **Abhishek Singh** using **Google Gemini** for systems framing, Python simulation authoring, and documentation review. All modeling assumptions, trade-off decisions, and scope boundaries were directed and verified by the author.
+
+* **Author:** Abhishek Singh
+* **Location:** Madhya Pradesh, India
+* **Emails:** `abhishek1033@gmail.com` | `abhishek.s@live.in` | `abhishek80@outlook.com`
+* **ORCID:** [https://orcid.org/0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)
+* **GitHub:** [https://github.com/Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)
+* **Copyright:** Copyright (c) 2026 Abhishek Singh — Released under the [MIT License](https://www.google.com/search?q=LICENSE).
