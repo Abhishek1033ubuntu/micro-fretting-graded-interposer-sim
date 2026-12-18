@@ -5,7 +5,8 @@
 [![Status](https://img.shields.io/badge/Status-In--Silico%20POC%20%7C%20Hardware%20Pending-orange.svg)](#scope-and-limitations)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg?logo=python&logoColor=white)](requirements.txt)
 [![AI Assisted](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4.svg?logo=google&logoColor=white)](#ai-collaboration--attribution)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25376179-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25376179)  
 
 **Monte Carlo-screened, dual-gate in-silico proof-of-concept** investigating micro-fretting corrosion, contact resistance drift (ΔR<sub>c</sub>), preload relaxation, Joule heating, and RF impedance matching across dry, non-noble, and two-layer graded interposer electrical connectors.
 
